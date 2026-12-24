@@ -22,6 +22,8 @@ These Azure labs use offline tests and synthetic data. Each project explains wha
 | [Application Migration](https://github.com/maylikenoother/resume-scoring-app/tree/main/infra/azure) | Model private PostgreSQL access and test release readiness for a FastAPI service |
 | [Operations & Resilience](https://github.com/maylikenoother/azure-operations-resilience) | Simulate dependency outages and verify restored data |
 | [Platform Automation](https://github.com/maylikenoother/azure-platform-automation) | Review detached disks with PowerShell and export a report through a manual pipeline |
+| [Azure AI Platform](https://github.com/maylikenoother/azure-ai-platform) | Test workspace filtering, citations and cost estimates before connecting a model |
+| [Multi-tenant SaaS](https://github.com/maylikenoother/azure-multitenant-saas) | Test access across workspaces and design PostgreSQL row-level security |
 
 **Research** · [Federated Learning for Botnet Detection](https://github.com/maylikenoother/federated-learning-botnet-detection)
 
