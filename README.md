@@ -1,38 +1,46 @@
-# Hi, I'm Mary Ogedengbe 👋
+# Mary Ogedengbe
 
-**Cloud Engineer | Azure Administrator | Co-Founder & CTO at CareAs**
+**Software Engineer | Backend Systems & Applied AI**
 
-I specialise in cloud infrastructure, automation, backend engineering and AI-enabled software architecture. I'm a Microsoft Certified Azure Administrator Associate (AZ-104) with an MSc in Cloud Computing. My research explored federated learning for detecting DDoS attacks on IoT networks.
+I build secure backend services and AI-powered applications. My experience includes commercial C#/.NET API development in financial services, Python and FastAPI, LLM integration, retrieval-augmented generation (RAG), model evaluation, and Azure deployment.
 
-## What I'm building
+I am an AI Engineer at [CareAs](https://careas.ai), working across AI application development, testing, security and reliability. I hold an MSc in Cloud Computing (Merit) and am a Microsoft Certified Azure Administrator Associate (AZ-104).
 
-As Co-Founder and CTO of [CareAs](https://careas.ai), I manage our Azure infrastructure and Microsoft 365 environment and lead the technical design of our social care platform. I work with developers on tenant isolation, role-based access, API contracts and recovery planning.
+## Selected work
 
-I also define requirements for AI-assisted documentation, including how retrieval-augmented generation (RAG) should cite sources and where staff must review drafts before use.
+| Project | Engineering focus | Try it |
+| --- | --- | --- |
+| [AI-Powered CV Review](https://github.com/maylikenoother/resume-scoring-app) | FastAPI document-processing pipeline, structured LLM feedback and secure review sessions | [Live demo](https://ai-cv-review-git-main-marys-projects-4e0296ca.vercel.app/) |
+| [Federated Learning for Botnet Detection](https://github.com/maylikenoother/federated-learning-botnet-detection) | MSc research comparing FedAvg, FedProx and asynchronous federated learning using Python, PyTorch and Flower | Research repository |
+| [Open License Media Search](https://github.com/maylikenoother/Open-license-media-search) | Asynchronous Openverse retrieval, filtering and metadata handling | [Live demo](https://open-license-media-search.vercel.app/) |
+| [Software Cost Estimation](https://github.com/maylikenoother/software-cost-estimation-app) | Function Point Analysis and transparent estimation | [Live demo](https://software-cost-estimation-app.vercel.app/) |
 
-## Featured engineering projects
+## Open-source contributions
 
-These Azure labs use offline tests and synthetic data. Each project explains what was tested and what still needs validation in Azure.
+- **vLLM:** [Merged PR #31610](https://github.com/vllm-project/vllm/pull/31610), regression test for required streaming tool calls with trailing JSON data.
+- **Home Assistant Core:** contributions to code quality, localisation and testing in the [upstream project](https://github.com/home-assistant/core).
 
-| Project | Engineering focus |
+## Cloud and AI systems labs
+
+These repositories use offline tests and synthetic data. They distinguish locally validated behaviour from designs that still need validation in Azure.
+
+| Lab | Engineering focus |
 | --- | --- |
-| [Enterprise Landing Zone](https://github.com/maylikenoother/azure-enterprise-landing-zone) | Audit resource group ownership with Azure Policy and Bicep |
-| [Enterprise Networking](https://github.com/maylikenoother/azure-enterprise-networking) | Model UK South hub and spoke networks with Terraform |
-| [Identity Governance](https://github.com/maylikenoother/azure-identity-governance) | Review access as staff join, change roles or leave |
-| [Application Migration](https://github.com/maylikenoother/resume-scoring-app/tree/main/infra/azure) | Model private PostgreSQL access and test release readiness for a FastAPI service |
-| [Operations & Resilience](https://github.com/maylikenoother/azure-operations-resilience) | Simulate dependency outages and verify restored data |
-| [Platform Automation](https://github.com/maylikenoother/azure-platform-automation) | Review detached disks with PowerShell and export a report through a manual pipeline |
-| [Azure AI Platform](https://github.com/maylikenoother/azure-ai-platform) | Test workspace filtering, citations and cost estimates before connecting a model |
-| [Multi-tenant SaaS](https://github.com/maylikenoother/azure-multitenant-saas) | Test access across workspaces and design PostgreSQL row-level security |
-
-**Research** · [Federated Learning for Botnet Detection](https://github.com/maylikenoother/federated-learning-botnet-detection)
+| [Azure AI Platform](https://github.com/maylikenoother/azure-ai-platform) | Retrieval filtering, citation checks and cost estimation |
+| [Multi-tenant SaaS](https://github.com/maylikenoother/azure-multitenant-saas) | Workspace access testing and PostgreSQL row-level security design |
+| [Application Migration](https://github.com/maylikenoother/resume-scoring-app/tree/main/infra/azure) | Private database connectivity and release readiness for FastAPI |
+| [Operations & Resilience](https://github.com/maylikenoother/azure-operations-resilience) | Dependency outages and recovery verification |
+| [Enterprise Landing Zone](https://github.com/maylikenoother/azure-enterprise-landing-zone) | Azure Policy and Bicep ownership governance |
+| [Enterprise Networking](https://github.com/maylikenoother/azure-enterprise-networking) | Terraform hub and spoke networking |
+| [Identity Governance](https://github.com/maylikenoother/azure-identity-governance) | Entra ID access reviews |
+| [Platform Automation](https://github.com/maylikenoother/azure-platform-automation) | PowerShell disk inventory and retention checks |
 
 ## Technical expertise
 
-- **Cloud and identity** · Microsoft Azure, Microsoft 365, Entra ID, RBAC
-- **Infrastructure and delivery** · Terraform, Bicep, GitHub Actions, Azure Pipelines, Docker, Kubernetes
-- **Backend and automation** · Python, FastAPI, PostgreSQL, PowerShell, JavaScript, C#
-- **AI and machine learning** · LLM workflow design, embeddings, semantic retrieval, federated learning, model evaluation
-- **Observability** · Azure Monitor, Application Insights, KQL
+- AI engineering: LLM integration, RAG, model evaluation, regression testing
+- Backend: Python, FastAPI, C#, ASP.NET Core, REST APIs, MediatR, EF Core, PostgreSQL
+- Machine learning: PyTorch, Flower, federated learning, empirical evaluation
+- Cloud and security: Azure, Entra ID, RBAC, Terraform, Bicep, tenant isolation
+- Delivery: GitHub Actions, Azure Pipelines, Docker, Kubernetes
 
-[LinkedIn](https://www.linkedin.com/in/mary-ogedengbe) · [Portfolio](https://mary-ogedengbe-portfolio.vercel.app/) · [CareAs](https://careas.ai)
+[Portfolio](https://mary-ogedengbe-portfolio.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/mary-ogedengbe/) | [Contact](mailto:ogedengbemary19@gmail.com)
